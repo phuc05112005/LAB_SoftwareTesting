@@ -1,0 +1,12 @@
+# Maven build output
+target/
+
+# Java bytecode & logs
+*.class
+*.log
+
+# IDE files
+nbproject/private/
+nb-configuration.xml
+.vscode/
+.idea/
